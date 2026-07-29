@@ -150,12 +150,34 @@
 
   <section class="projects">
     <h2 class="eyebrow">Projetos em Destaque</h2>
-    <div class="entry">
-      <div class="entry-date project-lang">TypeScript</div>
-      <div class="entry-body">
-        <p><a class="project-name" href="https://github.com/DevEderNO/nf-monitor" target="_blank" rel="noopener">NF-Monitor</a> — leitura e envio automatizado de notas fiscais eletrônicas (XML, PDF, ZIP) para a Sittax.</p>
+
+    <div class="case-study">
+      <div class="case-study-head">
+        <h3>NF-Monitor</h3>
+        <span class="case-tag">Electron · React · TypeScript · Prisma/SQLite</span>
+        <a href="https://github.com/DevEderNO/nf-monitor" target="_blank" rel="noopener">Ver repositório →</a>
       </div>
+      <dl class="case-grid">
+        <div>
+          <dt>Problema</dt>
+          <dd>Nas máquinas dos clientes da Sittax, notas fiscais eletrônicas (XML, PDF, ZIP) ficam espalhadas em diretórios locais e precisam chegar à plataforma sem depender de upload manual constante.</dd>
+        </div>
+        <div>
+          <dt>Abordagem</dt>
+          <dd>Aplicativo desktop que roda em segundo plano, varre pastas configuradas em rotinas agendadas, interpreta os arquivos fiscais e envia o conteúdo para a Sittax, mantendo estado local para não reprocessar o que já foi enviado.</dd>
+        </div>
+        <div>
+          <dt>Stack</dt>
+          <dd>Electron + React + TypeScript + Vite + Tailwind/Radix na interface; Prisma + SQLite para persistência local; node-schedule para as varreduras; pdf-parse, cheerio e adm-zip para interpretar XML/PDF/ZIP; electron-builder + electron-updater para empacotar e atualizar automaticamente em Windows, macOS e Linux.</dd>
+        </div>
+        <div>
+          <dt>Status</dt>
+          <dd>Em produção na Sittax desde 2023, atualmente na versão 3.0.0.</dd>
+        </div>
+      </dl>
     </div>
+
+    <p class="projects-other-label">Outros projetos</p>
     <div class="entry">
       <div class="entry-date project-lang">C#</div>
       <div class="entry-body">
