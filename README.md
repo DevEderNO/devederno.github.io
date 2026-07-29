@@ -1,7 +1,13 @@
-### devederno.github.io
+# devederno.github.io
 
-# LocPro
+Portfólio e currículo pessoal de Eder Neves de Oliveira — Desenvolvedor Full Stack (C#/.NET, Angular, React).
 
-Página desenvolvida como exercício do módulo de empreendedorismo do curso de Desenvolvimento Full Stack da Faculdade Delta.
+Site estático, sem build step: `index.html` + `assets/style.css` + `assets/script.js`. Publicado via GitHub Pages.
 
-![LocPro](readme.gif)
+## Rodar localmente
+
+```
+python3 -m http.server 8000
+```
+
+Depois abrir `http://localhost:8000`.
