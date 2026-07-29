@@ -76,10 +76,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 }
 
 .icon-btn {
+  display: inline-block;
   font-family: var(--font-mono);
   font-size: 0.75rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+  text-decoration: none;
   background: var(--paper-raised);
   color: var(--ink-muted);
   border: 1px solid var(--rule-strong);
@@ -346,6 +348,44 @@ section { margin-bottom: 2.1rem; }
   font-style: italic;
   margin-top: 0.6rem;
 }
+
+/* ---------- qr block ---------- */
+.qr-block {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-top: 2.4rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--rule);
+}
+.qr-wrap {
+  flex: none;
+  background: #ffffff;
+  padding: 5px;
+  border-radius: 4px;
+  line-height: 0;
+}
+.qr-text {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+.qr-text strong {
+  display: block;
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  margin-bottom: 0.15rem;
+}
+
+/* ---------- page nav (curriculo / curriculo-ats) ---------- */
+.page-nav {
+  display: flex;
+  gap: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+.page-nav a { text-decoration: none; color: var(--ink-muted); }
+.page-nav a:hover { color: var(--accent); }
 
 footer.colophon {
   margin-top: 3rem;

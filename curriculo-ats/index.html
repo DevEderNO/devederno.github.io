@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Eder Neves de Oliveira — Currículo (ATS)</title>
+<meta name="description" content="Versão em coluna única, otimizada para sistemas de triagem automática (ATS), do currículo de Eder Neves de Oliveira." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%BE%3C/text%3E%3C/svg%3E" />
+<style>
+  :root {
+    --paper: #ffffff;
+    --ink: #14181a;
+    --ink-muted: #40474b;
+    --accent: #205a4c;
+    --rule: #cfd3d0;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Arial, Helvetica, "Liberation Sans", sans-serif;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 1rem 2rem 0;
+    font-size: 0.8rem;
+  }
+  .topbar nav { display: flex; gap: 1rem; }
+  .topbar a { color: var(--accent); text-decoration: none; }
+  .topbar a:hover { text-decoration: underline; }
+
+  .page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 1.5rem 2rem 4rem;
+  }
+
+  a { color: var(--accent); }
+
+  h1 {
+    font-size: 1.55rem;
+    font-weight: 700;
+    margin: 0 0 0.2rem;
+  }
+
+  .role-line {
+    margin: 0 0 0.7rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--accent);
+  }
+
+  .contact-line {
+    margin: 0 0 1.6rem;
+    font-size: 0.85rem;
+    color: var(--ink-muted);
+  }
+
+  h2 {
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin: 1.6rem 0 0.6rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1.5px solid var(--ink);
+  }
+
+  section:first-of-type h2 { margin-top: 0; }
+
+  p { margin: 0 0 0.6rem; }
+
+  .job {
+    margin-bottom: 1rem;
+  }
+  .job-title {
+    font-weight: 700;
+    margin: 0;
+  }
+  .job-meta {
+    font-size: 0.85rem;
+    color: var(--ink-muted);
+    margin: 0 0 0.35rem;
+  }
+  ul {
+    margin: 0 0 0.2rem;
+    padding-left: 1.2rem;
+  }
+  li { margin-bottom: 0.25rem; }
+
+  .skills-line { margin-bottom: 0.5rem; }
+  .skills-line b { display: inline-block; min-width: 130px; }
+
+  .proj { margin-bottom: 0.5rem; }
+
+  footer {
+    margin-top: 2rem;
+    padding-top: 0.8rem;
+    border-top: 1px solid var(--rule);
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+  }
+
+  .print-btn {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.78rem;
+    background: #fff;
+    border: 1px solid #999;
+    border-radius: 3px;
+    padding: 0.4rem 0.7rem;
+    cursor: pointer;
+  }
+
+  @media print {
+    .topbar { display: none; }
+    .page { padding: 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <nav>
+    <a href="../">← Portfólio</a>
+    <a href="../curriculo/">Versão visual →</a>
+  </nav>
+  <button class="print-btn" onclick="window.print()">Salvar em PDF</button>
+</div>
+
+<div class="page">
+
+  <h1>Eder Neves de Oliveira</h1>
+  <p class="role-line">Desenvolvedor Full Stack — C#/.NET, Angular, React</p>
+  <p class="contact-line">
+    Goiânia, GO — Brasil &nbsp;|&nbsp;
+    ederneves_oliveira@hotmail.com &nbsp;|&nbsp;
+    linkedin.com/in/eder-neves-de-oliveira-42b881171 &nbsp;|&nbsp;
+    github.com/DevEderNO &nbsp;|&nbsp;
+    devederno.github.io
+  </p>
+
+  <section>
+    <h2>Resumo</h2>
+    <p>Desenvolvedor Full Stack com trajetória construída de suporte técnico até desenvolvimento de software, hoje concentrada em automação fiscal na Sittax - Inteligência Tributária. Atua de ponta a ponta em C#/.NET no back-end e Angular, React e React Native no front-end, com experiência em arquitetura orientada a domínio (DDD), Entity Framework Core e integração de dados fiscais. Aberto a oportunidades presenciais em Goiânia/Brasília, híbridas ou remotas.</p>
+  </section>
+
+  <section>
+    <h2>Experiência Profissional</h2>
+
+    <div class="job">
+      <p class="job-title">Desenvolvedor — Sittax - Inteligência Tributária</p>
+      <p class="job-meta">Autônomo · Aparecida de Goiânia, GO · dezembro de 2020 – atual</p>
+      <ul>
+        <li>Desenvolvimento de soluções de automação fiscal em C#/.NET, Angular e TypeScript.</li>
+        <li>Criação e manutenção do NF-Monitor, aplicativo desktop (Electron) que varre diretórios, identifica notas fiscais eletrônicas (XML, PDF, ZIP) e as envia automaticamente para processamento na plataforma.</li>
+        <li>Construção de APIs e rotinas de integração de dados fiscais seguindo padrões de Domain-Driven Design com Entity Framework Core.</li>
+        <li>Atuação full stack: back-end em C#/.NET, front-end em Angular/React e aplicações mobile em React Native.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Desenvolvedor Full Stack — Grupo Skill</p>
+      <p class="job-meta">Tempo integral · Goiânia e região · novembro de 2019 – novembro de 2020</p>
+      <ul>
+        <li>Desenvolvimento e manutenção de aplicações web full stack, atuando em todas as etapas do ciclo de desenvolvimento, do levantamento de requisitos à entrega em produção.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Analista de Sistema — DataRey Informática</p>
+      <p class="job-meta">Goiânia, GO · março de 2019 – novembro de 2019</p>
+      <ul>
+        <li>Promovido internamente para desenvolvimento e análise de sistemas após atuação em atendimento.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Atendente — DataRey Informática</p>
+      <p class="job-meta">Goiânia e região · dezembro de 2015 – março de 2019</p>
+      <ul>
+        <li>Atendimento e suporte técnico a clientes, período em que iniciou formação complementar em desenvolvimento (Delphi), o que impulsionou a transição para a área técnica.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-title">Estagiário — UNIVERSO (Universidade Salgado de Oliveira)</p>
+      <p class="job-meta">Goiânia, GO · janeiro de 2014 – novembro de 2015</p>
+      <ul>
+        <li>Estágio no laboratório de informática da universidade, com suporte técnico e manutenção de equipamentos.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Formação Acadêmica</h2>
+    <p><strong>Pós-Graduação em Desenvolvimento de Software Full Stack</strong> — Faculdade Delta, 2019–2020</p>
+    <p><strong>Graduação em Análise de Sistemas</strong> — Universidade Salgado de Oliveira (UNIVERSO), 2013–2018</p>
+  </section>
+
+  <section>
+    <h2>Habilidades Técnicas</h2>
+    <p class="skills-line"><b>Back-end:</b> C#, .NET / ASP.NET, Entity Framework Core, DDD, Java</p>
+    <p class="skills-line"><b>Front-end:</b> Angular, React, React Native, TypeScript, JavaScript</p>
+    <p class="skills-line"><b>Dados:</b> PostgreSQL, SQL Server</p>
+    <p class="skills-line"><b>Ferramentas e Práticas:</b> Git/GitHub, GitHub Actions, JWT / autenticação, análise de sistemas</p>
+  </section>
+
+  <section>
+    <h2>Projetos em Destaque</h2>
+    <p class="proj"><strong>NF-Monitor</strong> (TypeScript/Electron) — leitura e envio automatizado de notas fiscais eletrônicas para a Sittax. github.com/DevEderNO/nf-monitor</p>
+    <p class="proj"><strong>dotnet-infra-teste</strong> (C#) — arquitetura em DDD com Entity Framework Core e PostgreSQL. github.com/DevEderNO/dotnet-infra-teste</p>
+    <p class="proj"><strong>asp-net-6-minimal-api-auth</strong> (C#) — autenticação e autorização com JWT em ASP.NET 6 Minimal APIs. github.com/DevEderNO/asp-net-6-minimal-api-auth</p>
+    <p class="proj"><strong>open-cnpj</strong> (C#) — utilitário para consulta e validação de dados de CNPJ. github.com/DevEderNO/open-cnpj</p>
+    <p class="proj"><strong>sittax-crowler</strong> (JavaScript) — rotina de coleta de dados para a Sittax. github.com/DevEderNO/sittax-crowler</p>
+  </section>
+
+  <section>
+    <h2>Formação Complementar</h2>
+    <p>Aplicações Desktop — AgroSol Tecnologia (40h)</p>
+    <p>Delphi 10 Essentials — AgroSol Tecnologia (16h)</p>
+  </section>
+
+  <footer>
+    Versão em coluna única, otimizada para leitura por sistemas de triagem automática (ATS). Para a versão visual completa: devederno.github.io/curriculo
+  </footer>
+
+</div>
+</body>
+</html>
