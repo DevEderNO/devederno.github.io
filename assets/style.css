@@ -411,12 +411,28 @@ footer.colophon a:hover { color: var(--accent); }
   .header { flex-direction: column; }
 }
 
+@page { size: A4; margin: 1.2cm 1.4cm; }
+
 @media print {
   .topbar { display: none; }
-  body { background: #fff; }
-  .page { padding: 0.5cm 0.2cm; max-width: 100%; }
+  html { font-size: 12.5px; }
+  body { background: #fff; font-size: 12.5px; }
+  .page { padding: 0; max-width: 100%; animation: none; }
   a { color: inherit; text-decoration: none; }
-  .contact-row a[href^="tel"] { display: none; }
+  .header { margin-bottom: 0.6rem; }
+  .contact-row { padding: 0.4rem 0 0.7rem; margin-bottom: 0.9rem; }
+  section { margin-bottom: 0.8rem; }
+  .summary p { max-width: none; }
+  .entry { grid-template-columns: 96px 1fr; padding: 0.4rem 0; gap: 0.2rem 1.2rem; }
+  .qr-block { break-inside: avoid; }
+  .entry-group-label, .eyebrow { break-after: avoid; }
+  .projects .note { display: none; }
+  .entry-body li { margin-bottom: 0.1rem; }
+  .entry-body li, .entry, .skill-group { break-inside: avoid; }
+  .skills-grid { gap: 0.5rem 2rem; }
+  .qr-block { margin-top: 0.6rem; padding-top: 0.6rem; }
+  .qr-wrap svg { width: 56px; height: 56px; }
+  footer.colophon { display: none; }
 }
 
 @media (prefers-reduced-motion: no-preference) {

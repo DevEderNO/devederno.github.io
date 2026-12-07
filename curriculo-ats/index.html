@@ -160,13 +160,16 @@
     <h2>Experiência Profissional</h2>
 
     <div class="job">
-      <p class="job-title">Desenvolvedor — Sittax - Inteligência Tributária</p>
+      <p class="job-title">Desenvolvedor Full Stack Pleno — Sittax - Inteligência Tributária</p>
       <p class="job-meta">PJ · dedicação integral · Goiânia, GO · dezembro de 2020 – atual</p>
       <ul>
         <li>Referência técnica do módulo de DIFAL: adequação das regras às particularidades de cada UF e generalização do cálculo para as demais.</li>
-        <li>Automação da emissão das guias de DIFAL em C#, por integração via API ou por crawler nos portais das secretarias.</li>
+        <li>Automação da emissão das guias de DIFAL, por integração via API ou por crawler em Electron + Playwright nos portais das secretarias.</li>
         <li>Leitor genérico de NFS-e, capaz de interpretar os layouts diferentes de cada prefeitura, e automação em C# da captura dessas notas nos portais municipais.</li>
         <li>Criação e manutenção do NF-Monitor, aplicativo desktop (Electron) que varre diretórios, identifica notas fiscais eletrônicas (XML, PDF, ZIP) e as envia automaticamente para a plataforma.</li>
+        <li>Adequação da plataforma à Reforma Tributária (CBS/IBS e cClassTrib) e ao CNPJ alfanumérico, com mudanças coordenadas em 8 serviços, bibliotecas e SPAs.</li>
+        <li>Integrações com a Receita Federal (SERPRO, e-CAC e transmissão do PGDAS-D), com a SEFAZ (download de NF-e) e criação de uma API pública de apuração para parceiros.</li>
+        <li>Rotinas em segundo plano e mensageria com Hangfire e MassTransit/RabbitMQ.</li>
         <li>Atuação full stack em todos os produtos da plataforma, da importação de XML à apuração fiscal: back-end em C#/.NET com DDD e Entity Framework Core, front-end em Angular/React e mobile em React Native.</li>
       </ul>
     </div>
@@ -223,20 +226,26 @@
   </section>
 
   <section>
+    <h2>Idiomas</h2>
+    <p>Inglês — básico (leitura de documentação técnica)</p>
+  </section>
+
+  <section>
     <h2>Habilidades Técnicas</h2>
-    <p class="skills-line"><b>Back-end:</b> C#, .NET / ASP.NET, Entity Framework Core, DDD, Java, Spring, Node.js</p>
+    <p class="skills-line"><b>Back-end:</b> C#, .NET / ASP.NET Core, Entity Framework Core, Dapper, MediatR, DDD, JWT, Java / Spring, Node.js</p>
     <p class="skills-line"><b>Front-end:</b> Angular, React, React Native, TypeScript, JavaScript</p>
-    <p class="skills-line"><b>Dados:</b> PostgreSQL, SQL Server</p>
-    <p class="skills-line"><b>Ferramentas e Práticas:</b> Git/GitHub, GitHub Actions, JWT / autenticação, análise de sistemas</p>
+    <p class="skills-line"><b>Dados:</b> SQL Server, PostgreSQL, Redis</p>
+    <p class="skills-line"><b>Mensageria e Jobs:</b> MassTransit, RabbitMQ, Hangfire</p>
+    <p class="skills-line"><b>DevOps e Cloud:</b> Docker, Azure DevOps (CI/CD), AWS (S3, SES), Git/GitHub, GitHub Actions</p>
+    <p class="skills-line"><b>Testes e Automação:</b> NUnit, MSTest, Moq, Playwright, Selenium</p>
   </section>
 
   <section>
     <h2>Projetos em Destaque</h2>
     <p class="proj"><strong>NF-Monitor</strong> (TypeScript/Electron) — leitura e envio automatizado de notas fiscais eletrônicas para a Sittax. github.com/DevEderNO/nf-monitor</p>
     <p class="proj"><strong>dotnet-infra-teste</strong> (C#) — arquitetura em DDD com Entity Framework Core e PostgreSQL. github.com/DevEderNO/dotnet-infra-teste</p>
-    <p class="proj"><strong>asp-net-6-minimal-api-auth</strong> (C#) — autenticação e autorização com JWT em ASP.NET 6 Minimal APIs. github.com/DevEderNO/asp-net-6-minimal-api-auth</p>
-    <p class="proj"><strong>open-cnpj</strong> (C#) — utilitário para consulta e validação de dados de CNPJ. github.com/DevEderNO/open-cnpj</p>
-    <p class="proj"><strong>sittax-crowler</strong> (JavaScript) — rotina de coleta de dados para a Sittax. github.com/DevEderNO/sittax-crowler</p>
+    <p class="proj"><strong>imoveis-leilao-caixa</strong> (Python) — painel que coleta diariamente os imóveis à venda pela Caixa, filtra por cidade e destaca os financiáveis. github.com/DevEderNO/imoveis-leilao-caixa</p>
+    <p class="proj"><strong>Sittax Automações</strong> (JavaScript/Electron) — aplicativo desktop (Electron + Playwright) que automatiza a emissão de guias fiscais nos portais das secretarias. github.com/DevEderNO/sittax-crowler</p>
   </section>
 
 

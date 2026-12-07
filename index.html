@@ -52,13 +52,16 @@
     <div class="entry">
       <div class="entry-date">dez 2020<br>— atual</div>
       <div class="entry-body">
-        <h3>Desenvolvedor <span class="company">· Sittax — Inteligência Tributária</span></h3>
+        <h3>Desenvolvedor Full Stack Pleno <span class="company">· Sittax — Inteligência Tributária</span></h3>
         <p class="entry-meta">PJ · dedicação integral · Goiânia, GO</p>
         <ul>
           <li>Referência técnica do módulo de <strong>DIFAL</strong>: adequação das regras às particularidades de cada UF e generalização do cálculo para as demais.</li>
-          <li>Automação da emissão das guias de DIFAL em C#, por integração via API ou por crawler nos portais das secretarias.</li>
+          <li>Automação da emissão das guias de DIFAL, por integração via API ou por crawler em Electron + Playwright nos portais das secretarias.</li>
           <li><strong>Leitor genérico de NFS-e</strong>, capaz de interpretar os layouts diferentes de cada prefeitura, e automação em C# da captura dessas notas nos portais municipais.</li>
           <li>Criação e manutenção do <strong>NF-Monitor</strong>, sistema que varre diretórios, identifica notas fiscais eletrônicas (XML, PDF, ZIP) e as envia automaticamente para a plataforma.</li>
+          <li>Adequação da plataforma à <strong>Reforma Tributária</strong> (CBS/IBS e cClassTrib) e ao <strong>CNPJ alfanumérico</strong>, com mudanças coordenadas em 8 serviços, bibliotecas e SPAs.</li>
+          <li>Integrações com a Receita Federal (SERPRO, e-CAC e transmissão do PGDAS-D), com a SEFAZ (download de NF-e) e criação de uma <strong>API pública de apuração</strong> para parceiros.</li>
+          <li>Rotinas em segundo plano e mensageria com Hangfire e MassTransit/RabbitMQ.</li>
           <li>Atuação full stack em todos os produtos da plataforma, da importação de XML à apuração fiscal: back-end em C#/.NET com DDD e Entity Framework Core, front-end em Angular/React e mobile em React Native.</li>
         </ul>
       </div>
@@ -142,12 +145,20 @@
     </div>
   </section>
 
+  <section class="languages">
+    <h2 class="eyebrow">Idiomas</h2>
+    <div class="entry">
+      <div class="entry-date">Inglês</div>
+      <div class="entry-body"><p>Básico — leitura de documentação técnica</p></div>
+    </div>
+  </section>
+
   <section class="skills">
     <h2 class="eyebrow">Habilidades Técnicas</h2>
     <div class="skills-grid">
       <div class="skill-group">
         <h4>Back-end</h4>
-        <p>C#, .NET / ASP.NET, Entity Framework Core, DDD, Java / Spring, Node.js</p>
+        <p>C#, .NET / ASP.NET Core, Entity Framework Core, Dapper, MediatR, DDD, JWT, Java / Spring, Node.js</p>
       </div>
       <div class="skill-group">
         <h4>Front-end</h4>
@@ -155,11 +166,19 @@
       </div>
       <div class="skill-group">
         <h4>Dados</h4>
-        <p>PostgreSQL, SQL Server</p>
+        <p>SQL Server, PostgreSQL, Redis</p>
       </div>
       <div class="skill-group">
-        <h4>Ferramentas &amp; Práticas</h4>
-        <p>Git/GitHub, GitHub Actions, JWT / autenticação, análise de sistemas</p>
+        <h4>Mensageria &amp; Jobs</h4>
+        <p>MassTransit, RabbitMQ, Hangfire</p>
+      </div>
+      <div class="skill-group">
+        <h4>DevOps &amp; Cloud</h4>
+        <p>Docker, Azure DevOps (CI/CD), AWS (S3, SES), Git/GitHub, GitHub Actions</p>
+      </div>
+      <div class="skill-group">
+        <h4>Testes &amp; Automação</h4>
+        <p>NUnit, MSTest, Moq, Playwright, Selenium</p>
       </div>
     </div>
   </section>
@@ -201,21 +220,15 @@
       </div>
     </div>
     <div class="entry">
-      <div class="entry-date project-lang">C#</div>
+      <div class="entry-date project-lang">Python</div>
       <div class="entry-body">
-        <p><a class="project-name" href="https://github.com/DevEderNO/asp-net-6-minimal-api-auth" target="_blank" rel="noopener">asp-net-6-minimal-api-auth</a> — autenticação e autorização com JWT em ASP.NET 6 Minimal APIs.</p>
-      </div>
-    </div>
-    <div class="entry">
-      <div class="entry-date project-lang">C#</div>
-      <div class="entry-body">
-        <p><a class="project-name" href="https://github.com/DevEderNO/open-cnpj" target="_blank" rel="noopener">open-cnpj</a> — utilitário para consulta e validação de dados de CNPJ.</p>
+        <p><a class="project-name" href="https://github.com/DevEderNO/imoveis-leilao-caixa" target="_blank" rel="noopener">imoveis-leilao-caixa</a> — painel que coleta diariamente os imóveis à venda pela Caixa, filtra por cidade e destaca os financiáveis.</p>
       </div>
     </div>
     <div class="entry">
       <div class="entry-date project-lang">JavaScript</div>
       <div class="entry-body">
-        <p><a class="project-name" href="https://github.com/DevEderNO/sittax-crowler" target="_blank" rel="noopener">sittax-crowler</a> — rotina de coleta de dados para a Sittax.</p>
+        <p><a class="project-name" href="https://github.com/DevEderNO/sittax-crowler" target="_blank" rel="noopener">Sittax Automações</a> — aplicativo desktop (Electron + Playwright) que automatiza a emissão de guias fiscais nos portais das secretarias.</p>
       </div>
     </div>
     <p class="note">Veja todos os repositórios em <a href="https://github.com/DevEderNO" target="_blank" rel="noopener">github.com/DevEderNO</a> — mais de 50 projetos públicos desde 2015.</p>
